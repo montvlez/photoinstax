@@ -1,86 +1,19 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="es">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#f3f1ec">
-  <title>Still — Digital Photobooth</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:wght@400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#eeede8"><title>STILL — Digital Photobooth</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Press+Start+2P&family=Space+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header class="topbar">
-    <a class="wordmark" href="#" aria-label="Still home">STILL<span>®</span></a>
-    <div class="top-note">A DIGITAL PHOTOBOOTH</div>
-    <button class="text-button" id="galleryToggle" type="button">VIEW GALLERY <span id="photoCount">00</span></button>
-  </header>
-
-  <main>
-    <section class="intro" id="intro">
-      <p class="eyebrow">A MOMENT, PRESERVED</p>
-      <h1>Be here.<br><em>Be remembered.</em></h1>
-      <p class="intro-copy">A little space to capture a version of yourself.</p>
-      <button class="primary-button" id="startButton" type="button">ENTER THE BOOTH <span>↗</span></button>
-    </section>
-
-    <section class="booth hidden" id="booth" aria-label="Photobooth">
-      <div class="booth-heading">
-        <div>
-          <p class="eyebrow">THE PHOTOBOOTH</p>
-          <h2>Make a moment.</h2>
-        </div>
-        <button class="close-button" id="closeBooth" type="button" aria-label="Close camera">×</button>
-      </div>
-      <div class="camera-frame">
-        <video id="video" autoplay playsinline muted></video>
-        <div class="camera-placeholder" id="cameraPlaceholder">
-          <span class="camera-symbol">◎</span>
-          <p>Your camera will appear here.</p>
-        </div>
-        <div class="countdown hidden" id="countdown">3</div>
-        <div class="camera-label">LIVE VIEW / 001</div>
-      </div>
-      <div class="camera-controls">
-        <p id="cameraStatus">Allow camera access to begin.</p>
-        <button class="shutter-button" id="captureButton" type="button" disabled><span></span></button>
-        <button class="text-button" id="switchCamera" type="button">FLIP CAMERA</button>
-      </div>
-      <p class="small-note">Your photos stay in this browser session. Nothing is uploaded.</p>
-    </section>
-
-    <section class="gallery-section hidden" id="gallerySection">
-      <div class="gallery-heading">
-        <div>
-          <p class="eyebrow">YOUR LITTLE COLLECTION</p>
-          <h2>Moments in space.</h2>
-        </div>
-        <div class="gallery-actions">
-          <button class="text-button" id="newPhotoButton" type="button">TAKE ANOTHER +</button>
-          <button class="text-button" id="clearButton" type="button">CLEAR ALL</button>
-        </div>
-      </div>
-      <p class="gallery-hint">Drag a photograph to turn it. Scroll to explore.</p>
-      <div class="gallery-space" id="gallerySpace">
-        <div class="empty-gallery" id="emptyGallery">
-          <span>✳</span>
-          <p>Your photographs will float here.</p>
-        </div>
-      </div>
-      <div class="gallery-footer">
-        <span>STILL® / PERSONAL ARCHIVE</span>
-        <span>DRAG TO ROTATE · SCROLL TO ZOOM</span>
-      </div>
-    </section>
-  </main>
-
-  <footer class="footer">
-    <span>EST. 2026</span>
-    <span>TAKE YOUR TIME.</span>
-  </footer>
-
-  <canvas id="captureCanvas" hidden></canvas>
-  <script src="script.js"></script>
-</body>
-</html>
+<header class="topbar"><a class="wordmark" href="#">STILL<span>®</span></a><span class="top-note">A DIGITAL PHOTOBOOTH</span><button class="text-button" id="galleryToggle">VIEW GALLERY <span id="photoCount">00</span></button></header>
+<main>
+<section class="intro" id="intro"><p class="eyebrow">A MOMENT, PRESERVED</p><h1>Be here.<br><em>Be remembered.</em></h1><p class="intro-copy">A little space to capture a version of yourself.</p><button class="primary-button" id="startButton">ENTER THE BOOTH <span>↗</span></button></section>
+<section class="booth hidden" id="booth"><div class="section-heading"><div><p class="eyebrow">THE PHOTOBOOTH</p><h2>Make a moment.</h2></div><button class="close-button" id="closeBooth">×</button></div>
+<div class="camera-frame"><video id="video" autoplay playsinline muted></video><div class="camera-placeholder" id="cameraPlaceholder"><span>◎</span><p>Your camera will appear here.</p></div><div class="countdown hidden" id="countdown">3</div><div class="camera-label">LIVE VIEW / 001</div></div>
+<div class="camera-controls"><p id="cameraStatus">Allow camera access to begin.</p><button class="shutter-button" id="captureButton" disabled><span></span></button><button class="text-button" id="switchCamera">FLIP CAMERA</button></div><p class="small-note">Photos stay in this browser session. Nothing is uploaded.</p></section>
+<section class="gallery-section hidden" id="gallerySection"><div class="section-heading"><div><p class="eyebrow">YOUR LITTLE COLLECTION</p><h2>Moments in space.</h2></div><div class="gallery-actions"><button class="text-button" id="newPhotoButton">TAKE ANOTHER +</button><button class="text-button" id="clearButton">CLEAR ALL</button></div></div><p class="gallery-hint">Drag a photograph to turn it. Scroll to explore.</p><div class="gallery-space" id="gallerySpace"><div class="empty-gallery" id="emptyGallery"><span>✳</span><p>Your photographs will float here.</p></div></div><div class="gallery-footer"><span>STILL® / PERSONAL ARCHIVE</span><span>DRAG TO ROTATE · SCROLL TO ZOOM</span></div></section>
+</main><footer class="footer"><span>EST. 2026</span><span>TAKE YOUR TIME.</span></footer><canvas id="captureCanvas" hidden></canvas><script src="script.js"></script>
+</body></html>
